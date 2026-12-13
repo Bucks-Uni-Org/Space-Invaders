@@ -1,4 +1,4 @@
-# Base-Game-v1.0-
-This is the v1.0 of the space invaders game. This version has 1 boss (10hp) and 5x3 grid of base aliens to shoot(1hp)
-
+# Base-Game-v2.0-
+This is v2.0, The Final Version of the game. It works well and is in a clear folder structure.
+Runs on Python 3.12
 
